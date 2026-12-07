@@ -17,4 +17,6 @@ Applied Computing & Informatics graduate. I build websites and apps, integrate A
 - **Lead Finder**: AI-powered lead generation web app (Gemini API, map search, email and phone validation)
 - **[MCP Server](https://github.com/Cbre12/MCP_server_capstone_project)**: Python MCP server built with FastMCP that exposes tools to AI models
 
-<img src="https://streak-stats.demolab.com?user=Cbre12&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Cbre12&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+</p>
