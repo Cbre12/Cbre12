@@ -1,73 +1,20 @@
-# 👋 Hi, I'm Cole
-I build systems that improve workflows, automate repetitive tasks, and make applications easier to scale and maintain. I enjoy working on backend services, deployment automation, AI-powered tooling, and infrastructure that helps teams ship faster and operate more reliably.
+# Hi, I'm Cole 👋
 
-## 🚀 Areas of Interest
+**Platform Engineering · Web Applications · AI Automation**
 
-- ⚙️ Backend architecture and API development
-- 🤖 AI workflow integration and MCP servers
-- 🐳 Infrastructure automation and CI/CD
-- 🐧 Containerized environments and Linux systems
-- 📱 Mobile application development
+Applied Computing & Informatics graduate. I build websites and apps, integrate AI into them, and automate how they're tested and deployed.
 
-## 🛠️ Tech Stack
+### Focus Areas
+- **Websites & Apps**: responsive web apps, browser-based tools, and Android apps
+- **AI Integration**: connecting LLMs to real systems through APIs and MCP servers
+- **AI Automation**: replacing manual workflows with AI-driven pipelines
+- **CI/CD & DevOps**: automated build and deploy pipelines, containers, and Linux systems
 
-<div align="center">
+### Tech Stack
+<img src="https://skillicons.dev/icons?i=html,css,js,python,bash,docker,linux,githubactions,git,androidstudio&theme=dark" />
 
-<table>
-<tr>
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=python&theme=dark" width="70" /><br>
-<strong>Python</strong>
-</td>
-
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=js&theme=dark" width="70" /><br>
-<strong>JavaScript</strong>
-</td>
-
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=bash&theme=dark" width="70" /><br>
-<strong>Bash</strong>
-</td>
-
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=docker&theme=dark" width="70" /><br>
-<strong>Docker</strong>
-</td>
-
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=linux&theme=dark" width="70" /><br>
-<strong>Linux</strong>
-</td>
-
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" width="70" /><br>
-<strong>Android</strong>
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-## 🔨 What I'm Building
-
-<div align="center">
-
-| | Area | Focus |
-|:---:|:---:|:---|
-| 🔌 | **MCP Servers** | Connecting AI models to internal systems and operational workflows |
-| 📱 | **Mobile Apps** | Android applications built for usability and performance |
-| ⚙️ | **Infrastructure** | Automation pipelines, CI/CD systems, and containerized deployments |
-| 🤖 | **AI Integration** | Implementing AI into real-world systems and developer tooling |
-
-</div>
-
----
-
-<div align="center">
+### Featured Work
+- **Lead Finder**: AI-powered lead generation web app (Gemini API, map search, email and phone validation)
+- **[MCP Server](https://github.com/Cbre12/MCP_server_capstone_project)**: Python MCP server built with FastMCP that exposes tools to AI models
 
 <img src="https://streak-stats.demolab.com?user=Cbre12&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
-
-</div>
