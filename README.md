@@ -14,7 +14,7 @@ Applied Computing & Informatics graduate. I build websites and apps, integrate A
 <img src="https://skillicons.dev/icons?i=html,css,js,python,bash,docker,linux,githubactions,git,androidstudio&theme=dark" />
 
 ### Featured Work
-- **[Squareify](https://github.com/Cbre12/Squareify)**: buyer intent finding tool
+- Squareify: buyer intent finding tool
 - **[MCP Server](https://github.com/Cbre12/MCP_server_capstone_project)**: Python MCP server built with FastMCP that exposes tools to AI models
 
 <p align="center">
